@@ -1,10 +1,10 @@
-% Valores dos resultados. Fonte: models_4k_sky130nm, branch jics-metodo-unico
-%   - corrente e IDVD: database/calibracoes.db (metricas oficiais)
-%   - gm e janela do IceMOS: apresentacao/dados/e_metricas_dissertacao.json
-%   - linhas de base do PDK: apresentacao/dados/e_baseline.json
-%   - gds e ganho intrinseco: apresentacao/dados/jics_gds.json
-% Corrente: erro RMS relativo em forte inversao, |VGS| >= |VT0| + 0,15 V.
-% gm: media do erro relativo absoluto na mesma janela.
+% Result values. Source: models_4k_sky130nm, branch jics-metodo-unico
+%   - current and IDVD: database/calibracoes.db (official metrics)
+%   - gm and IceMOS window: apresentacao/dados/e_metricas_dissertacao.json
+%   - PDK baselines: apresentacao/dados/e_baseline.json
+%   - gds and intrinsic gain: apresentacao/dados/jics_gds.json
+% Current: relative RMS error in strong inversion, |VGS| >= |VT0| + 0.15 V.
+% gm: mean absolute relative error in the same window.
 
 \pgfkeys{
     /erro_pmos_current/.is family,
@@ -40,7 +40,7 @@
     icemos/.initial = 2.46
 }
 
-% erro ponderado da familia IDVD
+% weighted error of the IDVD family
 \pgfkeys{
     /erro_idvd/.is family,
     /erro_idvd,
