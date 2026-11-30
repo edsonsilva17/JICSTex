@@ -316,7 +316,7 @@ Fig.~\ref{fig:idvd} shows the output characteristics, and Table~\ref{tab:idvd} l
 
 \subsection{Output Conductance and Intrinsic Gain}
 
-For analog design, the slope of the output characteristics matters as much as the current. Fig.~\ref{fig:gds} shows the output conductance in saturation, and Table~\ref{tab:gain} lists its error at $|V_{GS}|=1.8$~V and the intrinsic gain $g_m/g_{ds}$ at $|V_{GS}|=|V_{DS}|=1.8$~V. The calibrated model gives the lowest $g_{ds}$ error for the NMOS 1.68/0.15 and the PMOS 0.42/0.18, with 11.8\% each, whereas for the NMOS 1.68/1 and the PMOS 0.42/1 the PDK at 25~$^\circ$C is closer.
+For analog design, the slope of the output characteristics matters as much as the current. Fig.~\ref{fig:gds} shows the output conductance in saturation, and Table~\ref{tab:gain} lists its error at $|V_{GS}|=1.8$~V and the intrinsic gain $g_m/g_{ds}$ at $|V_{GS}|=|V_{DS}|=1.8$~V, with $g_m$ taken from the saturation transfer curve by the same Savitzky--Golay derivative. The calibrated model gives the lowest $g_{ds}$ error for the NMOS 1.68/0.15 and the PMOS 0.42/0.18, with 11.8\% each, whereas for the NMOS 1.68/1 and the PMOS 0.42/1 the PDK at 25~$^\circ$C is closer.
 
 \begin{figure*}[t]
 	\centering
